@@ -11,3 +11,10 @@ class SignupResponse(BaseModel):
     email: str
     email_confirmation_required: bool
     message: str
+
+
+class SigninResponse(BaseModel):
+    user_id: str
+    email: str
+    access_token: str
+    message: str
